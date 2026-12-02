@@ -42,6 +42,7 @@
 | **`docs/CITY-CAMPAIGN-TEST-2026-10-29.md`** | **城市战役可玩化（社区文档实测）**：用我们自己的抓包核对文档全部事实主张；实现了只补缺失分区状态的 `regions` 分支；离线双重验证通过；spec = 生化斯坦 260（8 个原生分区 + type0 战役） |
 | **`docs/DEFENSE-FORGE-RECIPE.md`** | **✓✓ 伪造防守的标准配方（2026-10-29 实机：CHARBAL-VII 出 DEFENSE 卡且能开一局）**：五件套 + 自洽约束 + 界面字段对应 + 与 Oct-27/28 三次失败的差异清单 + 回滚 |
 | **`docs/DEFENSE-SAMPLE-2026-10-29.md`** | **首次抓到真实 DEFENSE 样本**：`type 4 战役 + planetEvents(eventType 1) + jointOperations` 三件套；UI 标签↔字段逐项对应；含 `Operation/Create` 请求体 |
+| **`docs/TELEMETRY-CHANNEL-2026-12-02.md`** | **★ 遥测通道 `testament.api.wwsga.me/{uuid}/telemetry` 实测解剖**：请求头逐行、body 原文、header 15 字段逐条、三个「字段名骗人」的坑（`psn_account` 不是 PSN 名、真判据是 `np_account_id`、`session_id` 不是时间戳）、`user_id` 三处独立印证、`accountId` 同名不同域警告；**走的是独立主机，离线 mock 必须一并处理** |
 
 ## 工具
 
